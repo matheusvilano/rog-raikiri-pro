@@ -10,6 +10,7 @@ The following gamepads are supported:
 
 - ROG Raikiri Pro (`0b05:1a3c`)
 - ROG Raikiri II (`0b05:1c92`)
+- ROG Raikiri II Pro PC (`0b05:1c65`)
 
 **This tool was made specifically for [xpad](https://github.com/paroj/xpad)**, and it has **NOT** been tested with any
 other drivers.
